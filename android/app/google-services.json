@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "664473852250",
+    "project_id": "my-lost-and-found-aa726",
+    "storage_bucket": "my-lost-and-found-aa726.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:664473852250:android:3da8f9b27e75af2f6c7b63",
+        "android_client_info": {
+          "package_name": "com.example.just_lost_and_found"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_rXWBDAJYIlF6U46ycBhZ-9Sw6UcvdOE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
